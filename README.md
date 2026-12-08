@@ -4,7 +4,7 @@
 
 ## 安装
 
-本机需安装 Node.js 24、npm 和可在终端运行的 Codex CLI。使用有本仓库访问权限的 GitHub 账号添加 Marketplace。
+本机需安装 Node.js 24、npm 和可在终端运行的 Codex CLI。Marketplace 目录公开，无需登录 GitHub 即可添加。
 
 ```sh
 codex plugin marketplace add zhangxudongsteven/agent-kit-codex-marketplace
@@ -19,3 +19,7 @@ codex plugin list --json
 ## 本地验证
 
 在本仓库根目录执行 `codex plugin marketplace add .`，再用相同的插件安装命令验证。
+
+## 使用许可
+
+本目录和配套文档仅供获授权的 Global OneClick 内部业务使用。详见 [LICENSE](LICENSE)。

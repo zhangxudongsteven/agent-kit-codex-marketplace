@@ -1,0 +1,22 @@
+{
+  "name": "globaloneclick-agent-kit",
+  "interface": {
+    "displayName": "Global One Click Agent Kit"
+  },
+  "plugins": [
+    {
+      "name": "agent-kit-codex",
+      "source": {
+        "source": "npm",
+        "package": "@globaloneclick/agent-kit-codex",
+        "version": "latest",
+        "registry": "https://registry.npmjs.org"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
